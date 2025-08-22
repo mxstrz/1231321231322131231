@@ -1,0 +1,145 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #121212;
+    color: #fff;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #1a1a1a;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo-link {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: inherit;
+}
+
+.site-title {
+    font-size: 24px;
+    font-weight: bold;
+    color: #fff;
+    margin-right: 15px;
+}
+
+.logo-image {
+    width: 40px;
+    height: 40px;
+    border-radius: 5px;
+    margin-right: 10px;
+}
+
+.logo-text {
+    font-size: 24px;
+    font-weight: bold;
+    color: #fff;
+}
+
+/* Новий стиль для навігації */
+nav {
+    margin-right: 750px; /* Відсуває весь блок навігації від правого краю на 150px */
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-item {
+    margin-left: 40px;
+}
+
+.nav-item a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    transition: color 0.3s;
+}
+
+.nav-item a:hover {
+    color: #ffd700;
+}
+
+/* Налаштування hero-секції */
+.hero {
+    position: relative;
+    width: 1720px;
+    height: 750px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding-left: 150px;
+    overflow: hidden;
+    background-image: url('/images/123.jpg');
+    background-size: 1600px 900px;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Налаштування контенту */
+.hero-content {
+    z-index: 1;
+    max-width: 600px;
+    color: #fff;
+}
+
+.game-title {
+    font-size: 60px;
+    font-weight: bold;
+    margin: 0 0 10px;
+}
+
+.game-subtitle {
+    font-size: 24px;
+    margin: 0 0 30px;
+}
+
+.call-to-action {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.buy-button {
+    padding: 15px 40px;
+    background-color: #ffd700;
+    color: #000;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.buy-button:hover {
+    background-color: #ffc400;
+}
+
+.about-button {
+    padding: 15px 40px;
+    background: transparent;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+    border: 2px solid #fff;
+    border-radius: 5px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.about-button:hover {
+    background-color: #fff;
+    color: #000;
+}
